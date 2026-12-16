@@ -1,0 +1,33 @@
+# prywatne notatki (źródło treści, nie trafiają do repo)
+tematy/
+
+# Nuxt
+.output
+.data
+.nuxt
+.nitro
+.cache
+dist
+
+# zależności
+node_modules
+
+# logi
+logs
+*.log
+
+# różne
+.DS_Store
+.fleet
+.idea
+.vscode/*
+!.vscode/extensions.json
+
+# lokalne zmienne środowiskowe
+.env
+.env.*
+!.env.example
+
+# artefakty testów
+test-results
+playwright-report
