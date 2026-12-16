@@ -20,12 +20,6 @@ npm run build && node .output/server/index.mjs
 
 Wymaga Node 20+. Nie potrzeba żadnych kluczy API.
 
-### Dane autora w stopce
-
-W repozytorium nie ma danych osobowych. Stopkę wypełniają opcjonalne zmienne środowiskowe
-(lista w `.env.example`): lokalnie w pliku `.env` (jest w `.gitignore`), na hostingu w ustawieniach projektu.
-Strony są prerenderowane, więc zmienne muszą być ustawione w czasie buildu. Puste pola są ukrywane.
-
 ## Co jest prawdziwe, a co symulowane
 
 **Model jest symulowany** (`server/utils/mockModel.ts`): odpowiedzi są skryptowane. Cała reszta działa naprawdę:
@@ -69,7 +63,5 @@ tests/                   Vitest: parser SSE, useChat, sanityzacja, chunker, wsta
 
 ## Wdrożenie
 
-Strony z treścią są prerenderowane, a `/api/chat` potrzebuje środowiska z obsługą odpowiedzi strumieniowych.
-Przetestowane lokalnie na Node (`node .output/server/index.mjs`). Na Vercel preset Nitro wykrywa się automatycznie;
-alternatywnie zwykły serwer Node w kontenerze (Render, Fly.io, Railway). Po wdrożeniu sprawdź demo na docelowym
-adresie, bo niektóre proxy buforują odpowiedzi strumieniowe (patrz `/streaming`, sekcja 7).
+Strony z treścią są prerenderowane, a `/api/chat` działa jako funkcja serwerowa ze streamingiem,
+więc hosting musi obsługiwać odpowiedzi strumieniowe (np. Vercel albo serwer Node).

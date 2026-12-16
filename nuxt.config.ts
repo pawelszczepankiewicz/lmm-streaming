@@ -46,9 +46,7 @@ export default defineNuxtConfig({
     ],
   },
 
-  // Dane autora w stopce nie są trzymane w repozytorium. Ustawia się je zmiennymi
-  // środowiskowymi (lokalnie w .env, na hostingu w ustawieniach projektu), np.
-  // NUXT_PUBLIC_AUTHOR_NAME. Puste pola są w stopce ukrywane.
+  // Stopka: opcjonalne dane z NUXT_PUBLIC_AUTHOR_* (puste pola są ukrywane)
   runtimeConfig: {
     public: {
       authorName: '',

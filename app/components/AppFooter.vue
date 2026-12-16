@@ -1,5 +1,4 @@
 <script setup lang="ts">
-// Dane autora pochodzą ze zmiennych środowiskowych (NUXT_PUBLIC_AUTHOR_*), nie z repozytorium
 const config = useRuntimeConfig().public
 
 const links = computed(() =>
